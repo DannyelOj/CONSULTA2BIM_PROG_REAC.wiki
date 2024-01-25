@@ -40,6 +40,7 @@
 
 * Este patrón es principalmente usado en sistemas basados en eventos, como las interfaces gráficas.
 
+![image](https://github.com/DannyelOj/CONSULTA2BIM_PROG_REAC/assets/115769565/ee03e732-ef82-4b1b-8943-5269e8fefb65)
 
 ***
 
@@ -60,4 +61,3 @@ notificadora)
 **DESVENTAJA**
 * Los suscriptores son notificados en un orden aleatorio.
 
-![image](https://github.com/DannyelOj/CONSULTA2BIM_PROG_REAC/assets/115769565/ee03e732-ef82-4b1b-8943-5269e8fefb65)
