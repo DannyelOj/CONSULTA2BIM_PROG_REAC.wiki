@@ -60,4 +60,6 @@ notificadora)
 
 **DESVENTAJA**
 * Los suscriptores son notificados en un orden aleatorio.
+* Actualizaciones inesperadas.
+* Se podrían producir actualizaciones en cascada muy ineficientes.
 
